@@ -3,13 +3,13 @@ from tensorflow.keras.preprocessing import image
 import numpy as np
 
 # Load the saved model
-model = tf.keras.models.load_model('fruit_recognition_model.h5')
+model = tf.keras.models.load_model("fruit_recognition_model.h5")
 
 # Class labels (must match the folder names used during training)
-class_labels = ['Apples', 'Mangoes', 'Oranges']
+class_labels = ["Apples", "Mangoes", "Oranges"]
 
 # Path to the image you want to test
-img_path = 'FruitsDB/Mangoes/Test/Mango_14_A.JPG'   # replace with your image file path
+img_path = "FruitsDB/Mangoes/Test/Mango_14_A.JPG"  # replace with your image file path
 
 # Load and preprocess the image
 img = image.load_img(img_path, target_size=(128, 128))
